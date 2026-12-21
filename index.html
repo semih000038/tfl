@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TFL E-DERGİ | Tomarza Fen Lisesi</title>
+    <meta
+      name="description"
+      content="Tomarza Fen Lisesi resmi dijital dergi platformu. Öğrencilerimizin bilim, kültür, sanat ve edebiyat yayınlarını gerçekçi 3D sayfa çevirme deneyimiyle okuyun."
+    />
+    <meta name="keywords" content="TFL E-DERGİ, Tomarza Fen Lisesi, dijital dergi, e-dergi, okul dergisi, Kayseri" />
+    <meta name="author" content="Tomarza Fen Lisesi" />
+    <meta name="theme-color" content="#0B1F3A" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%237B1E32' stroke-width='2.5'/%3E%3Cpath d='M18 19H31V45C31 43.3 29.7 42 28 42H18V19Z' fill='%23FFFFFF'/%3E%3Cpath d='M46 19H33V45C33 43.3 34.3 42 36 42H46V19Z' fill='%23E2E8F0'/%3E%3Crect x='29.5' y='18' width='5' height='27' rx='1' fill='%237B1E32'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="top-stripe"></div>
+
+    <!-- ÜST MENÜ (Görünür admin butonu YOKTUR — panel tamamen gizlidir) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <button type="button" class="brand-btn" id="brand-logo-btn" aria-label="TFL E-DERGİ">
+          <div class="brand-emblem">
+            <svg width="28" height="28" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M8 13.5H21.5C22.9 13.5 24 14.6 24 16V35C24 33.4 22.6 32.2 21 32.2H8V13.5Z" fill="#FFFFFF"/>
+              <path d="M40 13.5H26.5C25.1 13.5 24 14.6 24 16V35C24 33.4 25.4 32.2 27 32.2H40V13.5Z" fill="#E2E8F0"/>
+              <rect x="22.2" y="12" width="3.6" height="23.5" rx="1" fill="#7B1E32"/>
+              <path d="M12.5 19H19M12.5 23.5H19M12.5 28H16.5" stroke="#0B1F3A" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M29 19H35.5M29 23.5H35.5M29 28H33" stroke="#7B1E32" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M24 6.5L26 9L24 11.5L22 9L24 6.5Z" fill="#C9A24B"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">TFL <span>E-DERGİ</span></span>
+            <span class="brand-sub">Tomarza Fen Lisesi</span>
+          </div>
+        </button>
+
+        <nav class="nav-links" aria-label="Ana menü">
+          <a href="#" class="nav-link active">Ana Sayfa</a>
+          <a href="#dergi-arsivi" class="nav-link">Dergi Arşivi</a>
+          <a href="#hakkinda" class="nav-link">Hakkında</a>
+        </nav>
+
+        <div class="search-wrap desktop-only">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+          <input type="search" id="global-search" class="search-input" placeholder="Dergi veya konu ara..." aria-label="Dergi ara" />
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menüyü aç">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer">
+        <div class="search-wrap" style="width:100%;margin-bottom:12px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+          <input type="search" id="mobile-search" class="search-input" placeholder="Dergi veya konu ara..." />
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <a href="#" class="nav-link">Ana Sayfa</a>
+          <a href="#dergi-arsivi" class="nav-link">Dergi Arşivi</a>
+          <a href="#hakkinda" class="nav-link">Hakkında</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO BÖLÜMÜ -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="hero-badge">Tomarza Fen Lisesi Dijital Yayın Platformu</span>
+            <h1>Bilimin, Kültürün ve Sanatın <span>Dijital Arşivi</span></h1>
+            <p>
+              Tomarza Fen Lisesi öğrencileri ve öğretmenleri tarafından hazırlanan tüm dergi
+              sayılarını, gerçek bir dergi okuma hissi veren 3D sayfa çevirme ve tek sayfa büyütme
+              deneyimiyle inceleyin.
+            </p>
+            <div class="hero-actions">
+              <a href="#dergi-arsivi" class="btn btn-bordo">Dergileri İncele</a>
+              <button type="button" id="hero-latest-btn" class="btn btn-ghost-light hidden">Son Sayıyı Oku →</button>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong id="stat-total-mags">4</strong>
+                <span>Yayınlanan Sayı</span>
+              </div>
+              <div class="hero-stat">
+                <strong id="stat-total-pages">32</strong>
+                <span>Toplam Sayfa</span>
+              </div>
+              <div class="hero-stat gold">
+                <strong>3D</strong>
+                <span>Sayfa Çevirme</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cover-wrap" id="hero-cover-wrap"></div>
+        </div>
+      </section>
+
+      <!-- DERGİ ARŞİVİ -->
+      <section id="dergi-arsivi" class="archive-section">
+        <div class="container">
+          <div class="archive-header">
+            <div>
+              <div class="eyebrow">Yayın Arşivimiz</div>
+              <h2 class="section-title">Tüm Dergi Sayıları</h2>
+            </div>
+
+            <div class="sort-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="m3 8 4-4 4 4M7 4v16M21 16l-4 4-4-4M17 20V4"/>
+              </svg>
+              <select id="magazine-sort" aria-label="Dergi sıralama">
+                <option value="date_desc">En Yeni Yayın</option>
+                <option value="date_asc">En Eski Yayın</option>
+                <option value="title_asc">Alfabetik (A → Z)</option>
+                <option value="title_desc">Alfabetik (Z → A)</option>
+                <option value="views_desc">En Çok Okunan</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-pills" id="category-pills"></div>
+          <div id="mag-grid" class="mag-grid"></div>
+        </div>
+      </section>
+
+      <!-- HAKKINDA -->
+      <section id="hakkinda" class="about-section">
+        <div class="container about-grid">
+          <div class="about-card">
+            <div class="about-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3>Gerçekçi 3D Okuyucu</h3>
+            <p>
+              Masaüstünde yan yana çift sayfa, mobilde tek sayfa görünümü. İstediğiniz sayfaya
+              tıklayarak büyütebilir veya köşelerden sürükleyip 3D çevirebilirsiniz.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon bordo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="8" y1="13" x2="16" y2="13"/>
+                <line x1="8" y1="17" x2="14" y2="17"/>
+              </svg>
+            </div>
+            <h3>PDF ve Görsel Desteği</h3>
+            <p>
+              PDF dosyaları otomatik sayfa algılamayla, görsel dergiler ise doğal alfabetik
+              sıralamayla (sayfa-1, sayfa-2... sayfa-10) anında açılır.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/>
+              </svg>
+            </div>
+            <h3>Tomarza Fen Lisesi Kültürü</h3>
+            <p>
+              Akademik başarı, bilimsel araştırma ve sanatsal üretimi buluşturan kurumsal okul
+              yayın arşivimiz doğrudan tarayıcınızda hızla çalışır.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Görünür admin linki YOKTUR) -->
+    <footer class="site-footer">
+      <div class="footer-stripe"></div>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div style="display:inline-flex;align-items:center;gap:12px;">
+              <div class="brand-emblem dark">
+                <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                  <path d="M8 13.5H21.5C22.9 13.5 24 14.6 24 16V35C24 33.4 22.6 32.2 21 32.2H8V13.5Z" fill="#FFFFFF"/>
+                  <path d="M40 13.5H26.5C25.1 13.5 24 14.6 24 16V35C24 33.4 25.4 32.2 27 32.2H40V13.5Z" fill="#E2E8F0"/>
+                  <rect x="22.2" y="12" width="3.6" height="23.5" rx="1" fill="#7B1E32"/>
+                </svg>
+              </div>
+              <div class="brand-text">
+                <span class="brand-title dark">TFL <span>E-DERGİ</span></span>
+                <span class="brand-sub dark">Tomarza Fen Lisesi</span>
+              </div>
+            </div>
+            <p class="footer-desc">
+              Tomarza Fen Lisesi E-Dergisi; öğrencilerimizin bilim, teknoloji, edebiyat, kültür ve
+              sanat alanındaki çalışmalarını dijital ortamda prestijli bir okuma deneyimiyle sunar.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Hızlı Bağlantılar</h4>
+            <ul class="footer-list">
+              <li><a href="#">Ana Sayfa</a></li>
+              <li><a href="#dergi-arsivi">Dergi Arşivi</a></li>
+              <li><a href="#hakkinda">Platform Hakkında</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-heading">Kurumsal İletişim</h4>
+            <ul class="footer-list">
+              <li>Tomarza Fen Lisesi, Tomarza / Kayseri</li>
+              <li>edergi@tomarzafenlisesi.edu.tr</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="footer-year">2026</span> Tomarza Fen Lisesi E-Dergisi. Tüm hakları saklıdır.</span>
+          <span style="color:#CBD5E1;font-weight:600;">TFL E-DERGİ Dijital Yayın Platformu</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- OVERLAYS (Dergi Okuyucu + Gizli Yönetim Paneli) -->
+    <div id="reader-overlay" class="reader-overlay hidden"></div>
+    <div id="admin-login-modal" class="admin-modal-overlay hidden"></div>
+    <div id="admin-shell" class="admin-shell hidden"></div>
+
+    <!-- YEREL KÜTÜPHANELER (Sunucu/Localhost gerekmez, çevrimdışı çalışır!) -->
+    <script src="libs/page-flip.browser.js"></script>
+    <script src="libs/pdf.min.js"></script>
+    <script src="libs/pdf.worker.min.js"></script>
+    <script src="assets/ornek-dergiler/pdf-ornek-data.js"></script>
+
+    <!-- UYGULAMA BETİKLERİ -->
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/db.js"></script>
+    <script src="assets/js/reader.js"></script>
+    <script src="assets/js/admin.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
